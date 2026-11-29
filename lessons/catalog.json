@@ -3,6 +3,55 @@
   "updatedAt": "2026-11-29",
   "lessons": [
     {
+      "id": "video_podcast_finjan_etika_hubungan",
+      "category": "VIDEO_ANALYSIS",
+      "dayLabel": "Video 23",
+      "dateLabel": "29 Nov 2026",
+      "title": "Podcast Finjan: Etika Relasi, Peringkat Prioritas, & Tipe Hubungan",
+      "subtitle": "Kecerdasan Situasional, Klasifikasi Hubungan, & Etika Perpisahan",
+      "sourceName": "إذاعة ثمانية",
+      "level": "CEFR B2–C1",
+      "youtubeVideoId": "pJ0auP7dbcY",
+      "startSeconds": 7274,
+      "endSeconds": 7577,
+      "pdfFileName": "Bahasa_Arab_Analisis_Video_Podcast_Finjan_Etika_Hubungan_TAFL.pdf",
+      "jsonFileName": "Bahasa_Arab_Analisis_Video_Podcast_Finjan_Etika_Hubungan_TAFL.json",
+      "jsonUrl": "https://raw.githubusercontent.com/jodijhouranda/shalatvibe-gt5/main/lessons/arabic_content/Bahasa_Arab_Analisis_Video_Podcast_Finjan_Etika_Hubungan_TAFL.json",
+      "segments": [
+        {
+          "label": "02:01:14 – 02:02:01",
+          "startSec": 7274,
+          "endSec": 7321
+        },
+        {
+          "label": "02:02:01 – 02:02:57",
+          "startSec": 7321,
+          "endSec": 7377
+        },
+        {
+          "label": "02:02:57 – 02:03:47",
+          "startSec": 7377,
+          "endSec": 7427
+        },
+        {
+          "label": "02:03:47 – 02:04:42",
+          "startSec": 7427,
+          "endSec": 7482
+        },
+        {
+          "label": "02:04:42 – 02:05:36",
+          "startSec": 7482,
+          "endSec": 7536
+        },
+        {
+          "label": "02:05:36 – 02:06:17",
+          "startSec": 7536,
+          "endSec": 7577
+        }
+      ],
+      "updatedAt": "2026-11-29"
+    },
+    {
       "id": "video_lempeng_tektonik_bbc",
       "category": "VIDEO_ANALYSIS",
       "dayLabel": "Video 22",
