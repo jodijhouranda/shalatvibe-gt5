@@ -1,7 +1,56 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-28",
+  "updatedAt": "2026-11-29",
   "lessons": [
+    {
+      "id": "video_lempeng_tektonik_bbc",
+      "category": "VIDEO_ANALYSIS",
+      "dayLabel": "Video 22",
+      "dateLabel": "29 Nov 2026",
+      "title": "Lempeng Tektonik: Struktur Lapisan Bumi & Dinamika Gempa",
+      "subtitle": "Geologi, Batas Konvergen–Divergen–Transform, & Vulkanisme",
+      "sourceName": "BBC News عربي",
+      "level": "CEFR B2–C1",
+      "youtubeVideoId": "8EstdkXTtT0",
+      "startSeconds": 7,
+      "endSeconds": 208,
+      "pdfFileName": "Bahasa_Arab_Analisis_Video_Lempeng_Tektonik_BBC_TAFL.pdf",
+      "jsonFileName": "Bahasa_Arab_Analisis_Video_Lempeng_Tektonik_BBC_TAFL.json",
+      "jsonUrl": "https://raw.githubusercontent.com/jodijhouranda/shalatvibe-gt5/main/lessons/arabic_content/Bahasa_Arab_Analisis_Video_Lempeng_Tektonik_BBC_TAFL.json",
+      "segments": [
+        {
+          "label": "00:07 – 00:42",
+          "startSec": 7,
+          "endSec": 42
+        },
+        {
+          "label": "00:43 – 01:09",
+          "startSec": 43,
+          "endSec": 69
+        },
+        {
+          "label": "01:10 – 01:55",
+          "startSec": 70,
+          "endSec": 115
+        },
+        {
+          "label": "01:56 – 02:36",
+          "startSec": 116,
+          "endSec": 156
+        },
+        {
+          "label": "02:37 – 03:10",
+          "startSec": 157,
+          "endSec": 190
+        },
+        {
+          "label": "03:11 – 03:28",
+          "startSec": 191,
+          "endSec": 208
+        }
+      ],
+      "updatedAt": "2026-11-29"
+    },
     {
       "id": "video_podcast_finjan_konsep_negara",
       "category": "VIDEO_ANALYSIS",
