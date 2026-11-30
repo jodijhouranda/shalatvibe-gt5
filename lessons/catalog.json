@@ -1,7 +1,51 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-29",
+  "updatedAt": "2026-11-30",
   "lessons": [
+    {
+      "id": "video_ammiyah_saudi_lima_riyal_kampus",
+      "category": "VIDEO_ANALYSIS",
+      "dayLabel": "Video 24",
+      "dateLabel": "30 Nov 2026",
+      "title": "'Ammiyah Saudi: Kisah Lima Riyal di Halaman Kampus",
+      "subtitle": "Narasi Harian, Idiom Emosi Saudi, & Percakapan Kampus",
+      "sourceName": "Arabic comprehensible",
+      "level": "CEFR B2–C1",
+      "youtubeVideoId": "bLJd0YMabDo",
+      "startSeconds": 107,
+      "endSeconds": 279,
+      "pdfFileName": "Bahasa_Arab_Analisis_Video_Ammiyah_Saudi_Lima_Riyal_Kampus_TAFL.pdf",
+      "jsonFileName": "Bahasa_Arab_Analisis_Video_Ammiyah_Saudi_Lima_Riyal_Kampus_TAFL.json",
+      "jsonUrl": "https://raw.githubusercontent.com/jodijhouranda/shalatvibe-gt5/main/lessons/arabic_content/Bahasa_Arab_Analisis_Video_Ammiyah_Saudi_Lima_Riyal_Kampus_TAFL.json",
+      "segments": [
+        {
+          "label": "01:47 – 02:21",
+          "startSec": 107,
+          "endSec": 141
+        },
+        {
+          "label": "02:21 – 02:57",
+          "startSec": 141,
+          "endSec": 177
+        },
+        {
+          "label": "02:57 – 03:35",
+          "startSec": 177,
+          "endSec": 215
+        },
+        {
+          "label": "03:35 – 04:10",
+          "startSec": 215,
+          "endSec": 250
+        },
+        {
+          "label": "04:10 – 04:39",
+          "startSec": 250,
+          "endSec": 279
+        }
+      ],
+      "updatedAt": "2026-11-30"
+    },
     {
       "id": "video_podcast_finjan_etika_hubungan",
       "category": "VIDEO_ANALYSIS",
