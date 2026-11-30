@@ -3,6 +3,55 @@
   "updatedAt": "2026-11-30",
   "lessons": [
     {
+      "id": "video_podcast_perawatan_diri",
+      "category": "VIDEO_ANALYSIS",
+      "dayLabel": "Video 25",
+      "dateLabel": "30 Nov 2026",
+      "title": "Podcast WAKE UP: Enam Dimensi Perawatan Diri Seimbang",
+      "subtitle": "Pengembangan Akal, Emosi, Spiritual, Sosial, & Karier-Finansial",
+      "sourceName": "WAKE UP",
+      "level": "CEFR B2–C1",
+      "youtubeVideoId": "lqH4X3ECkcU",
+      "startSeconds": 142,
+      "endSeconds": 473,
+      "pdfFileName": "Bahasa_Arab_Analisis_Video_Podcast_Perawatan_Diri_TAFL.pdf",
+      "jsonFileName": "Bahasa_Arab_Analisis_Video_Podcast_Perawatan_Diri_TAFL.json",
+      "jsonUrl": "https://raw.githubusercontent.com/jodijhouranda/shalatvibe-gt5/main/lessons/arabic_content/Bahasa_Arab_Analisis_Video_Podcast_Perawatan_Diri_TAFL.json",
+      "segments": [
+        {
+          "label": "02:22 – 03:24",
+          "startSec": 142,
+          "endSec": 204
+        },
+        {
+          "label": "03:24 – 04:24",
+          "startSec": 204,
+          "endSec": 264
+        },
+        {
+          "label": "04:24 – 05:14",
+          "startSec": 264,
+          "endSec": 314
+        },
+        {
+          "label": "05:14 – 06:10",
+          "startSec": 314,
+          "endSec": 370
+        },
+        {
+          "label": "06:10 – 07:09",
+          "startSec": 370,
+          "endSec": 429
+        },
+        {
+          "label": "07:09 – 07:53",
+          "startSec": 429,
+          "endSec": 473
+        }
+      ],
+      "updatedAt": "2026-11-30"
+    },
+    {
       "id": "video_ammiyah_saudi_lima_riyal_kampus",
       "category": "VIDEO_ANALYSIS",
       "dayLabel": "Video 24",
