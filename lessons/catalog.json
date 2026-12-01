@@ -1,7 +1,56 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-30",
+  "updatedAt": "2026-12-01",
   "lessons": [
+    {
+      "id": "video_podcast_persamaan_kekayaan",
+      "category": "VIDEO_ANALYSIS",
+      "dayLabel": "Video 26",
+      "dateLabel": "01 Dec 2026",
+      "title": "Podcast Ghilaf: Persamaan Kekayaan & Perdebatan Pegawai vs. Bisnis",
+      "subtitle": "Tiga Sumber Pendapatan, Neraca Kekayaan, & Statistik Pasar Kerja",
+      "sourceName": "برامج مختلف",
+      "level": "CEFR B2–C1",
+      "youtubeVideoId": "Brs2qH4Te0M",
+      "startSeconds": 55,
+      "endSeconds": 318,
+      "pdfFileName": "Bahasa_Arab_Analisis_Video_Podcast_Persamaan_Kekayaan_TAFL.pdf",
+      "jsonFileName": "Bahasa_Arab_Analisis_Video_Podcast_Persamaan_Kekayaan_TAFL.json",
+      "jsonUrl": "https://raw.githubusercontent.com/jodijhouranda/shalatvibe-gt5/main/lessons/arabic_content/Bahasa_Arab_Analisis_Video_Podcast_Persamaan_Kekayaan_TAFL.json",
+      "segments": [
+        {
+          "label": "00:55 – 01:45",
+          "startSec": 55,
+          "endSec": 105
+        },
+        {
+          "label": "01:45 – 02:25",
+          "startSec": 105,
+          "endSec": 145
+        },
+        {
+          "label": "02:25 – 03:13",
+          "startSec": 145,
+          "endSec": 193
+        },
+        {
+          "label": "03:13 – 03:58",
+          "startSec": 193,
+          "endSec": 238
+        },
+        {
+          "label": "03:58 – 04:40",
+          "startSec": 238,
+          "endSec": 280
+        },
+        {
+          "label": "04:40 – 05:18",
+          "startSec": 280,
+          "endSec": 318
+        }
+      ],
+      "updatedAt": "2026-12-01"
+    },
     {
       "id": "video_podcast_perawatan_diri",
       "category": "VIDEO_ANALYSIS",
