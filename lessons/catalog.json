@@ -3,6 +3,60 @@
   "updatedAt": "2026-12-02",
   "lessons": [
     {
+      "id": "video_podcast_ketahanan_mental_keterampilan",
+      "category": "VIDEO_ANALYSIS",
+      "dayLabel": "Video 28",
+      "dateLabel": "02 Dec 2026",
+      "title": "Podcast Sa'ah: Ketahanan Mental, Keterampilan Publik, & Jebakan Obat",
+      "subtitle": "Dualitas Hidup, Seni Retorika, & Statistik Antidepresan Global",
+      "sourceName": "ساعة | HOUR",
+      "level": "CEFR B2–C1",
+      "youtubeVideoId": "cNW3BzF2aqo",
+      "startSeconds": 272,
+      "endSeconds": 560,
+      "pdfFileName": "Bahasa_Arab_Analisis_Video_Podcast_Ketahanan_Mental_Keterampilan_TAFL.pdf",
+      "jsonFileName": "Bahasa_Arab_Analisis_Video_Podcast_Ketahanan_Mental_Keterampilan_TAFL.json",
+      "jsonUrl": "https://raw.githubusercontent.com/jodijhouranda/shalatvibe-gt5/main/lessons/arabic_content/Bahasa_Arab_Analisis_Video_Podcast_Ketahanan_Mental_Keterampilan_TAFL.json",
+      "segments": [
+        {
+          "label": "04:32 – 05:31",
+          "startSec": 272,
+          "endSec": 331
+        },
+        {
+          "label": "05:31 – 06:05",
+          "startSec": 331,
+          "endSec": 365
+        },
+        {
+          "label": "06:05 – 06:48",
+          "startSec": 365,
+          "endSec": 408
+        },
+        {
+          "label": "06:48 – 07:25",
+          "startSec": 408,
+          "endSec": 445
+        },
+        {
+          "label": "07:25 – 08:11",
+          "startSec": 445,
+          "endSec": 491
+        },
+        {
+          "label": "08:11 – 08:50",
+          "startSec": 491,
+          "endSec": 530
+        },
+        {
+          "label": "08:50 – 09:20",
+          "startSec": 530,
+          "endSec": 560
+        }
+      ],
+      "updatedAt": "2026-12-02"
+    },
+    {
       "id": "video_podcast_yaqin_pengendalian_diri",
       "category": "VIDEO_ANALYSIS",
       "dayLabel": "Video 27",
