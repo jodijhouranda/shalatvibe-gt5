@@ -1,7 +1,56 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-01",
+  "updatedAt": "2026-12-02",
   "lessons": [
+    {
+      "id": "video_podcast_yaqin_pengendalian_diri",
+      "category": "VIDEO_ANALYSIS",
+      "dayLabel": "Video 27",
+      "dateLabel": "02 Dec 2026",
+      "title": "Podcast Yaqin: Tantangan Pengendalian Diri & Ketenangan Jiwa",
+      "subtitle": "Pengendalian Diri, Ilusi Dunia, & Makna Petunjuk Ilahi",
+      "sourceName": "ابراهيم محمد | Leem",
+      "level": "CEFR B2–C1",
+      "youtubeVideoId": "EWOgBSIMhqE",
+      "startSeconds": 10,
+      "endSeconds": 289,
+      "pdfFileName": "Bahasa_Arab_Analisis_Video_Podcast_Yaqin_Pengendalian_Diri_TAFL.pdf",
+      "jsonFileName": "Bahasa_Arab_Analisis_Video_Podcast_Yaqin_Pengendalian_Diri_TAFL.json",
+      "jsonUrl": "https://raw.githubusercontent.com/jodijhouranda/shalatvibe-gt5/main/lessons/arabic_content/Bahasa_Arab_Analisis_Video_Podcast_Yaqin_Pengendalian_Diri_TAFL.json",
+      "segments": [
+        {
+          "label": "00:10 – 00:58",
+          "startSec": 10,
+          "endSec": 58
+        },
+        {
+          "label": "00:58 – 01:36",
+          "startSec": 58,
+          "endSec": 96
+        },
+        {
+          "label": "01:36 – 02:27",
+          "startSec": 96,
+          "endSec": 147
+        },
+        {
+          "label": "02:27 – 03:07",
+          "startSec": 147,
+          "endSec": 187
+        },
+        {
+          "label": "03:07 – 03:54",
+          "startSec": 187,
+          "endSec": 234
+        },
+        {
+          "label": "03:54 – 04:49",
+          "startSec": 234,
+          "endSec": 289
+        }
+      ],
+      "updatedAt": "2026-12-02"
+    },
     {
       "id": "video_podcast_persamaan_kekayaan",
       "category": "VIDEO_ANALYSIS",
