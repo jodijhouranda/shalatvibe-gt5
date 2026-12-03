@@ -1,7 +1,51 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-02",
+  "updatedAt": "2026-12-03",
   "lessons": [
+    {
+      "id": "video_kesiapsiagaan_eropa_dw",
+      "category": "VIDEO_ANALYSIS",
+      "dayLabel": "Video 29",
+      "dateLabel": "03 Dec 2026",
+      "title": "Kesiapsiagaan Eropa: Bunker, Perisai Timur, & Doktrin Pertahanan",
+      "subtitle": "Geopolitik Pertahanan Eropa, Logistik NATO, & Hukum Darurat",
+      "sourceName": "DW عربية",
+      "level": "CEFR B2–C1",
+      "youtubeVideoId": "jKz97PoZffc",
+      "startSeconds": 240,
+      "endSeconds": 393,
+      "pdfFileName": "Bahasa_Arab_Analisis_Video_Kesiapsiagaan_Eropa_DW_TAFL.pdf",
+      "jsonFileName": "Bahasa_Arab_Analisis_Video_Kesiapsiagaan_Eropa_DW_TAFL.json",
+      "jsonUrl": "https://raw.githubusercontent.com/jodijhouranda/shalatvibe-gt5/main/lessons/arabic_content/Bahasa_Arab_Analisis_Video_Kesiapsiagaan_Eropa_DW_TAFL.json",
+      "segments": [
+        {
+          "label": "04:00 – 04:41",
+          "startSec": 240,
+          "endSec": 281
+        },
+        {
+          "label": "04:41 – 05:14",
+          "startSec": 281,
+          "endSec": 314
+        },
+        {
+          "label": "05:14 – 05:45",
+          "startSec": 314,
+          "endSec": 345
+        },
+        {
+          "label": "05:45 – 06:10",
+          "startSec": 345,
+          "endSec": 370
+        },
+        {
+          "label": "06:10 – 06:33",
+          "startSec": 370,
+          "endSec": 393
+        }
+      ],
+      "updatedAt": "2026-12-03"
+    },
     {
       "id": "video_podcast_ketahanan_mental_keterampilan",
       "category": "VIDEO_ANALYSIS",
