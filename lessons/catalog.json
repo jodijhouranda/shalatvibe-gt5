@@ -3,6 +3,55 @@
   "updatedAt": "2026-12-03",
   "lessons": [
     {
+      "id": "video_podcast_finjan_fokus_distraksi",
+      "category": "VIDEO_ANALYSIS",
+      "dayLabel": "Video 30",
+      "dateLabel": "03 Dec 2026",
+      "title": "Podcast Finjan: Perbedaan Fokus & Atensi di Era Distraksi Digital",
+      "subtitle": "Neuropsikologi Konsentrasi, Kebiasaan Ponsel, & Kecemasan",
+      "sourceName": "إذاعة ثمانية",
+      "level": "CEFR B2–C1",
+      "youtubeVideoId": "6GI89f8TuCc",
+      "startSeconds": 726,
+      "endSeconds": 1036,
+      "pdfFileName": "Bahasa_Arab_Analisis_Video_Podcast_Finjan_Fokus_Distraksi_TAFL.pdf",
+      "jsonFileName": "Bahasa_Arab_Analisis_Video_Podcast_Finjan_Fokus_Distraksi_TAFL.json",
+      "jsonUrl": "https://raw.githubusercontent.com/jodijhouranda/shalatvibe-gt5/main/lessons/arabic_content/Bahasa_Arab_Analisis_Video_Podcast_Finjan_Fokus_Distraksi_TAFL.json",
+      "segments": [
+        {
+          "label": "12:06 – 12:41",
+          "startSec": 726,
+          "endSec": 761
+        },
+        {
+          "label": "12:41 – 13:26",
+          "startSec": 761,
+          "endSec": 806
+        },
+        {
+          "label": "13:26 – 14:28",
+          "startSec": 806,
+          "endSec": 868
+        },
+        {
+          "label": "14:32 – 15:30",
+          "startSec": 872,
+          "endSec": 930
+        },
+        {
+          "label": "15:30 – 16:22",
+          "startSec": 930,
+          "endSec": 982
+        },
+        {
+          "label": "16:22 – 17:16",
+          "startSec": 982,
+          "endSec": 1036
+        }
+      ],
+      "updatedAt": "2026-12-03"
+    },
+    {
       "id": "video_kesiapsiagaan_eropa_dw",
       "category": "VIDEO_ANALYSIS",
       "dayLabel": "Video 29",
