@@ -1,7 +1,56 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03",
+  "updatedAt": "2026-12-04",
   "lessons": [
+    {
+      "id": "video_keajaiban_ekonomi_singapura",
+      "category": "VIDEO_ANALYSIS",
+      "dayLabel": "Video 31",
+      "dateLabel": "01 Dec 2026",
+      "title": "Keajaiban Ekonomi Singapura: Negara Hukum, Antikorupsi, & Investasi",
+      "subtitle": "Makroekonomi, Tata Kelola Kelembagaan, & Transformasi Industri",
+      "sourceName": "CNN Business Arabic الاقتصادية CNN",
+      "level": "CEFR B2–C1",
+      "youtubeVideoId": "cxxKG7R--_s",
+      "startSeconds": 190,
+      "endSeconds": 380,
+      "pdfFileName": "Bahasa_Arab_Analisis_Video_Keajaiban_Ekonomi_Singapura_TAFL.pdf",
+      "jsonFileName": "Bahasa_Arab_Analisis_Video_Keajaiban_Ekonomi_Singapura_TAFL.json",
+      "jsonUrl": "https://raw.githubusercontent.com/jodijhouranda/shalatvibe-gt5/main/lessons/arabic_content/Bahasa_Arab_Analisis_Video_Keajaiban_Ekonomi_Singapura_TAFL.json",
+      "segments": [
+        {
+          "label": "03:10 – 03:45",
+          "startSec": 190,
+          "endSec": 225
+        },
+        {
+          "label": "03:45 – 04:10",
+          "startSec": 225,
+          "endSec": 250
+        },
+        {
+          "label": "04:10 – 04:41",
+          "startSec": 250,
+          "endSec": 281
+        },
+        {
+          "label": "04:41 – 05:13",
+          "startSec": 281,
+          "endSec": 313
+        },
+        {
+          "label": "05:13 – 05:50",
+          "startSec": 313,
+          "endSec": 350
+        },
+        {
+          "label": "05:50 – 06:20",
+          "startSec": 350,
+          "endSec": 380
+        }
+      ],
+      "updatedAt": "2026-12-04"
+    },
     {
       "id": "video_podcast_finjan_fokus_distraksi",
       "category": "VIDEO_ANALYSIS",
