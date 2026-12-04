@@ -3,6 +3,60 @@
   "updatedAt": "2026-12-04",
   "lessons": [
     {
+      "id": "video_podcast_bidon_waraq_kekuatan_psikologis",
+      "category": "VIDEO_ANALYSIS",
+      "dayLabel": "Video 32",
+      "dateLabel": "04 Dec 2026",
+      "title": "Podcast Bidon Waraq: Membangun Kekuatan Psikologis & Daya Lenting",
+      "subtitle": "Psikologi Krisis, Adaptasi Nyata, & Kritik Budaya Deterministik",
+      "sourceName": "بودكاست بدون ورق",
+      "level": "CEFR B2–C1",
+      "youtubeVideoId": "-i1uF3pa0oI",
+      "startSeconds": 214,
+      "endSeconds": 536,
+      "pdfFileName": "Bahasa_Arab_Analisis_Video_Podcast_Bidon_Waraq_Kekuatan_Psikologis_TAFL.pdf",
+      "jsonFileName": "Bahasa_Arab_Analisis_Video_Podcast_Bidon_Waraq_Kekuatan_Psikologis_TAFL.json",
+      "jsonUrl": "https://raw.githubusercontent.com/jodijhouranda/shalatvibe-gt5/main/lessons/arabic_content/Bahasa_Arab_Analisis_Video_Podcast_Bidon_Waraq_Kekuatan_Psikologis_TAFL.json",
+      "segments": [
+        {
+          "label": "03:34 – 04:24",
+          "startSec": 214,
+          "endSec": 264
+        },
+        {
+          "label": "04:24 – 05:27",
+          "startSec": 264,
+          "endSec": 327
+        },
+        {
+          "label": "05:27 – 06:21",
+          "startSec": 327,
+          "endSec": 381
+        },
+        {
+          "label": "06:21 – 07:15",
+          "startSec": 381,
+          "endSec": 435
+        },
+        {
+          "label": "07:15 – 07:42",
+          "startSec": 435,
+          "endSec": 462
+        },
+        {
+          "label": "07:42 – 08:23",
+          "startSec": 462,
+          "endSec": 503
+        },
+        {
+          "label": "08:23 – 08:56",
+          "startSec": 503,
+          "endSec": 536
+        }
+      ],
+      "updatedAt": "2026-12-04"
+    },
+    {
       "id": "video_keajaiban_ekonomi_singapura",
       "category": "VIDEO_ANALYSIS",
       "dayLabel": "Video 31",
