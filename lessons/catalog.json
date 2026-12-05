@@ -1,7 +1,51 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-04",
+  "updatedAt": "2026-12-05",
   "lessons": [
+    {
+      "id": "video_kekuatan_pikiran_neurosains",
+      "category": "VIDEO_ANALYSIS",
+      "dayLabel": "Video 33",
+      "dateLabel": "04 Dec 2026",
+      "title": "Kekuatan Pikiran: Neuroplastisitas & Apotek Internal Tubuh",
+      "subtitle": "Neurosains, Sejarah Konsep Otak, & Kimia Neurotransmiter",
+      "sourceName": "DW Documentary وثائقية دي دبليو",
+      "level": "CEFR B2–C1",
+      "youtubeVideoId": "ON7V2XiQFrM",
+      "startSeconds": 133,
+      "endSeconds": 337,
+      "pdfFileName": "Bahasa_Arab_Analisis_Video_Kekuatan_Pikiran_Neurosains_TAFL.pdf",
+      "jsonFileName": "Bahasa_Arab_Analisis_Video_Kekuatan_Pikiran_Neurosains_TAFL.json",
+      "jsonUrl": "https://raw.githubusercontent.com/jodijhouranda/shalatvibe-gt5/main/lessons/arabic_content/Bahasa_Arab_Analisis_Video_Kekuatan_Pikiran_Neurosains_TAFL.json",
+      "segments": [
+        {
+          "label": "02:13 – 02:56",
+          "startSec": 133,
+          "endSec": 176
+        },
+        {
+          "label": "02:56 – 03:45",
+          "startSec": 176,
+          "endSec": 225
+        },
+        {
+          "label": "03:45 – 04:22",
+          "startSec": 225,
+          "endSec": 262
+        },
+        {
+          "label": "04:22 – 04:51",
+          "startSec": 262,
+          "endSec": 291
+        },
+        {
+          "label": "04:51 – 05:37",
+          "startSec": 291,
+          "endSec": 337
+        }
+      ],
+      "updatedAt": "2026-12-05"
+    },
     {
       "id": "video_podcast_bidon_waraq_kekuatan_psikologis",
       "category": "VIDEO_ANALYSIS",
