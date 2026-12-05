@@ -3,6 +3,60 @@
   "updatedAt": "2026-12-05",
   "lessons": [
     {
+      "id": "video_podcast_finjan_ilmu_masa_depan",
+      "category": "VIDEO_ANALYSIS",
+      "dayLabel": "Video 34",
+      "dateLabel": "05 Dec 2026",
+      "title": "Ilmu Masa Depan vs. Ramalan",
+      "subtitle": "Podcast Finjan — Jenis-Jenis Masa Depan & Perencanaan Strategis",
+      "sourceName": "إذاعة ثمانية (Podcast Finjan)",
+      "level": "CEFR B2–C1",
+      "youtubeVideoId": "mv9k2cinFZI",
+      "startSeconds": 1451,
+      "endSeconds": 1751,
+      "pdfFileName": "Bahasa_Arab_Analisis_Video_Podcast_Finjan_Ilmu_Masa_Depan_TAFL.pdf",
+      "jsonFileName": "Bahasa_Arab_Analisis_Video_Podcast_Finjan_Ilmu_Masa_Depan_TAFL.json",
+      "jsonUrl": "https://raw.githubusercontent.com/jodijhouranda/shalatvibe-gt5/main/lessons/arabic_content/Bahasa_Arab_Analisis_Video_Podcast_Finjan_Ilmu_Masa_Depan_TAFL.json",
+      "segments": [
+        {
+          "label": "24:11 – 24:53",
+          "startSec": 1451,
+          "endSec": 1493
+        },
+        {
+          "label": "24:53 – 25:38",
+          "startSec": 1493,
+          "endSec": 1538
+        },
+        {
+          "label": "25:38 – 26:23",
+          "startSec": 1538,
+          "endSec": 1583
+        },
+        {
+          "label": "26:23 – 27:05",
+          "startSec": 1583,
+          "endSec": 1625
+        },
+        {
+          "label": "27:05 – 27:49",
+          "startSec": 1625,
+          "endSec": 1669
+        },
+        {
+          "label": "27:49 – 28:32",
+          "startSec": 1669,
+          "endSec": 1712
+        },
+        {
+          "label": "28:32 – 29:11",
+          "startSec": 1712,
+          "endSec": 1751
+        }
+      ],
+      "updatedAt": "2026-12-05"
+    },
+    {
       "id": "video_kekuatan_pikiran_neurosains",
       "category": "VIDEO_ANALYSIS",
       "dayLabel": "Video 33",
