@@ -3,6 +3,60 @@
   "updatedAt": "2026-12-06",
   "lessons": [
     {
+      "id": "video_podcast_socrates_bank_pembangunan_islam",
+      "category": "VIDEO_ANALYSIS",
+      "dayLabel": "Video 36",
+      "dateLabel": "06 Dec 2026",
+      "title": "Peran Global Bank Pembangunan Islam (IDB)",
+      "subtitle": "Podcast Socrates — Pembiayaan Berdaulat & Proyek Metro Dakar",
+      "sourceName": "إذاعة ثمانية (بودكاست سقراط)",
+      "level": "CEFR B2–C1",
+      "youtubeVideoId": "yPuqrU74oMo",
+      "startSeconds": 6093,
+      "endSeconds": 6385,
+      "pdfFileName": "Bahasa_Arab_Analisis_Video_Podcast_Socrates_Bank_Pembangunan_Islam_TAFL.pdf",
+      "jsonFileName": "Bahasa_Arab_Analisis_Video_Podcast_Socrates_Bank_Pembangunan_Islam_TAFL.json",
+      "jsonUrl": "https://raw.githubusercontent.com/jodijhouranda/shalatvibe-gt5/main/lessons/arabic_content/Bahasa_Arab_Analisis_Video_Podcast_Socrates_Bank_Pembangunan_Islam_TAFL.json",
+      "segments": [
+        {
+          "label": "1:41:33 – 1:42:15",
+          "startSec": 6093,
+          "endSec": 6135
+        },
+        {
+          "label": "1:42:15 – 1:43:00",
+          "startSec": 6135,
+          "endSec": 6180
+        },
+        {
+          "label": "1:43:00 – 1:43:41",
+          "startSec": 6180,
+          "endSec": 6221
+        },
+        {
+          "label": "1:43:41 – 1:44:22",
+          "startSec": 6221,
+          "endSec": 6262
+        },
+        {
+          "label": "1:44:22 – 1:45:02",
+          "startSec": 6262,
+          "endSec": 6302
+        },
+        {
+          "label": "1:45:02 – 1:45:43",
+          "startSec": 6302,
+          "endSec": 6343
+        },
+        {
+          "label": "1:45:43 – 1:46:25",
+          "startSec": 6343,
+          "endSec": 6385
+        }
+      ],
+      "updatedAt": "2026-12-06"
+    },
+    {
       "id": "video_perlombaan_bulan_geopolitik",
       "category": "VIDEO_ANALYSIS",
       "dayLabel": "Video 35",
