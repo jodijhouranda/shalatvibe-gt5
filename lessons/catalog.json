@@ -1,7 +1,51 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-07",
   "lessons": [
+    {
+      "id": "video_pertanian_cerdas_ai",
+      "category": "VIDEO_ANALYSIS",
+      "dayLabel": "Video 37",
+      "dateLabel": "07 Dec 2026",
+      "title": "Pertanian Cerdas Berbasis AI di Jerman dan India",
+      "subtitle": "DW العربية — Traktor Otonom, Laser Pembasmi Gulma & Ketergantungan Data",
+      "sourceName": "DW عربية",
+      "level": "CEFR B2–C1",
+      "youtubeVideoId": "BydHAIH1eeY",
+      "startSeconds": 563,
+      "endSeconds": 738,
+      "pdfFileName": "Bahasa_Arab_Analisis_Video_Pertanian_Cerdas_AI_TAFL.pdf",
+      "jsonFileName": "Bahasa_Arab_Analisis_Video_Pertanian_Cerdas_AI_TAFL.json",
+      "jsonUrl": "https://raw.githubusercontent.com/jodijhouranda/shalatvibe-gt5/main/lessons/arabic_content/Bahasa_Arab_Analisis_Video_Pertanian_Cerdas_AI_TAFL.json",
+      "segments": [
+        {
+          "label": "09:23 – 10:01",
+          "startSec": 563,
+          "endSec": 601
+        },
+        {
+          "label": "10:01 – 10:43",
+          "startSec": 601,
+          "endSec": 643
+        },
+        {
+          "label": "10:43 – 11:13",
+          "startSec": 643,
+          "endSec": 673
+        },
+        {
+          "label": "11:13 – 11:41",
+          "startSec": 673,
+          "endSec": 701
+        },
+        {
+          "label": "11:41 – 12:18",
+          "startSec": 701,
+          "endSec": 738
+        }
+      ],
+      "updatedAt": "2026-12-07"
+    },
     {
       "id": "video_podcast_socrates_bank_pembangunan_islam",
       "category": "VIDEO_ANALYSIS",
