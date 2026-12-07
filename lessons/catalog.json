@@ -3,6 +3,60 @@
   "updatedAt": "2026-12-07",
   "lessons": [
     {
+      "id": "video_podcast_finjan_persaingan_china_as",
+      "category": "VIDEO_ANALYSIS",
+      "dayLabel": "Video 38",
+      "dateLabel": "07 Dec 2026",
+      "title": "Persaingan Ekonomi Tiongkok vs. Amerika Serikat",
+      "subtitle": "Podcast Finjan — Perlambatan Pertumbuhan & Pergeseran Strategis Beijing",
+      "sourceName": "إذاعة ثمانية (بودكاست فنجان)",
+      "level": "CEFR B2–C1",
+      "youtubeVideoId": "b6BoRSNuD1s",
+      "startSeconds": 6165,
+      "endSeconds": 6457,
+      "pdfFileName": "Bahasa_Arab_Analisis_Video_Podcast_Finjan_Persaingan_China_AS_TAFL.pdf",
+      "jsonFileName": "Bahasa_Arab_Analisis_Video_Podcast_Finjan_Persaingan_China_AS_TAFL.json",
+      "jsonUrl": "https://raw.githubusercontent.com/jodijhouranda/shalatvibe-gt5/main/lessons/arabic_content/Bahasa_Arab_Analisis_Video_Podcast_Finjan_Persaingan_China_AS_TAFL.json",
+      "segments": [
+        {
+          "label": "1:42:45 – 1:43:30",
+          "startSec": 6165,
+          "endSec": 6210
+        },
+        {
+          "label": "1:43:30 – 1:44:12",
+          "startSec": 6210,
+          "endSec": 6252
+        },
+        {
+          "label": "1:44:12 – 1:44:52",
+          "startSec": 6252,
+          "endSec": 6292
+        },
+        {
+          "label": "1:44:52 – 1:45:32",
+          "startSec": 6292,
+          "endSec": 6332
+        },
+        {
+          "label": "1:45:32 – 1:46:12",
+          "startSec": 6332,
+          "endSec": 6372
+        },
+        {
+          "label": "1:46:12 – 1:46:55",
+          "startSec": 6372,
+          "endSec": 6415
+        },
+        {
+          "label": "1:46:55 – 1:47:37",
+          "startSec": 6415,
+          "endSec": 6457
+        }
+      ],
+      "updatedAt": "2026-12-07"
+    },
+    {
       "id": "video_pertanian_cerdas_ai",
       "category": "VIDEO_ANALYSIS",
       "dayLabel": "Video 37",
