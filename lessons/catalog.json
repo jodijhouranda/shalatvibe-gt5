@@ -1,7 +1,56 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-07",
+  "updatedAt": "2026-12-08",
   "lessons": [
+    {
+      "id": "video_evolusi_uang_kredit",
+      "category": "VIDEO_ANALYSIS",
+      "dayLabel": "Video 39",
+      "dateLabel": "05 Dec 2026",
+      "title": "Evolusi Uang: Dari Uang Kertas Tiongkok hingga Ekonomi Kecepatan Data",
+      "subtitle": "Sejarah Moneter, Standar Emas, Penciptaan Kredit Bank, & Uang Digital",
+      "sourceName": "Lumia - بالعربي",
+      "level": "CEFR B2–C1",
+      "youtubeVideoId": "J_00ltF9vxQ",
+      "startSeconds": 255,
+      "endSeconds": 423,
+      "pdfFileName": "Bahasa_Arab_Analisis_Video_Evolusi_Uang_Kredit_TAFL.pdf",
+      "jsonFileName": "Bahasa_Arab_Analisis_Video_Evolusi_Uang_Kredit_TAFL.json",
+      "jsonUrl": "https://raw.githubusercontent.com/jodijhouranda/shalatvibe-gt5/main/lessons/arabic_content/Bahasa_Arab_Analisis_Video_Evolusi_Uang_Kredit_TAFL.json",
+      "segments": [
+        {
+          "label": "04:15 – 04:49",
+          "startSec": 255,
+          "endSec": 289
+        },
+        {
+          "label": "04:49 – 05:22",
+          "startSec": 289,
+          "endSec": 322
+        },
+        {
+          "label": "05:22 – 05:53",
+          "startSec": 322,
+          "endSec": 353
+        },
+        {
+          "label": "05:53 – 06:22",
+          "startSec": 353,
+          "endSec": 382
+        },
+        {
+          "label": "06:22 – 06:46",
+          "startSec": 382,
+          "endSec": 406
+        },
+        {
+          "label": "06:46 – 07:03",
+          "startSec": 406,
+          "endSec": 423
+        }
+      ],
+      "updatedAt": "2026-12-08"
+    },
     {
       "id": "video_podcast_finjan_persaingan_china_as",
       "category": "VIDEO_ANALYSIS",
