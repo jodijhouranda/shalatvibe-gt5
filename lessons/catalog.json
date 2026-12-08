@@ -3,6 +3,60 @@
   "updatedAt": "2026-12-08",
   "lessons": [
     {
+      "id": "video_podcast_ghilaf_filsafat_budaya",
+      "category": "VIDEO_ANALYSIS",
+      "dayLabel": "Video 40",
+      "dateLabel": "08 Dec 2026",
+      "title": "Geografi Pemikiran: Barat Analitis vs. Timur Holistik",
+      "subtitle": "Podcast Ghilaf — Akar Yunani, Zaman Pencerahan & Individualisme Modern",
+      "sourceName": "إذاعة مختلف (بودكاست غلاف)",
+      "level": "CEFR B2–C1",
+      "youtubeVideoId": "UUk3zvXtIY4",
+      "startSeconds": 870,
+      "endSeconds": 1162,
+      "pdfFileName": "Bahasa_Arab_Analisis_Video_Podcast_Ghilaf_Filsafat_Budaya_TAFL.pdf",
+      "jsonFileName": "Bahasa_Arab_Analisis_Video_Podcast_Ghilaf_Filsafat_Budaya_TAFL.json",
+      "jsonUrl": "https://raw.githubusercontent.com/jodijhouranda/shalatvibe-gt5/main/lessons/arabic_content/Bahasa_Arab_Analisis_Video_Podcast_Ghilaf_Filsafat_Budaya_TAFL.json",
+      "segments": [
+        {
+          "label": "14:30 – 15:10",
+          "startSec": 870,
+          "endSec": 910
+        },
+        {
+          "label": "15:10 – 15:52",
+          "startSec": 910,
+          "endSec": 952
+        },
+        {
+          "label": "15:52 – 16:33",
+          "startSec": 952,
+          "endSec": 993
+        },
+        {
+          "label": "16:33 – 17:16",
+          "startSec": 993,
+          "endSec": 1036
+        },
+        {
+          "label": "17:16 – 17:58",
+          "startSec": 1036,
+          "endSec": 1078
+        },
+        {
+          "label": "17:58 – 18:42",
+          "startSec": 1078,
+          "endSec": 1122
+        },
+        {
+          "label": "18:42 – 19:22",
+          "startSec": 1122,
+          "endSec": 1162
+        }
+      ],
+      "updatedAt": "2026-12-08"
+    },
+    {
       "id": "video_evolusi_uang_kredit",
       "category": "VIDEO_ANALYSIS",
       "dayLabel": "Video 39",
