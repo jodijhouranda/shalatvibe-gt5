@@ -3,6 +3,60 @@
   "updatedAt": "2026-12-09",
   "lessons": [
     {
+      "id": "video_podcast_finjan_ekonomi_islam_2026",
+      "category": "VIDEO_ANALYSIS",
+      "dayLabel": "Video 42",
+      "dateLabel": "09 Dec 2026",
+      "title": "Podcast Finjan: Perbedaan Mazhab Ekonomi & Sistem Ekonomi Islam",
+      "subtitle": "Kaidah Al-Ghunm bil-Ghurm & Kontekstualisasi Syariah bersama Dr. Mutlaq al-Jasir",
+      "sourceName": "إذاعة ثمانية (Podcast Finjan)",
+      "level": "CEFR B2–C1",
+      "youtubeVideoId": "iV3TTeikskA",
+      "startSeconds": 305,
+      "endSeconds": 554,
+      "pdfFileName": "Bahasa_Arab_Analisis_Video_Podcast_Finjan_Ekonomi_Islam_TAFL.pdf",
+      "jsonFileName": "Bahasa_Arab_Analisis_Video_Podcast_Finjan_Ekonomi_Islam_TAFL.json",
+      "jsonUrl": "https://raw.githubusercontent.com/jodijhouranda/shalatvibe-gt5/main/lessons/arabic_content/Bahasa_Arab_Analisis_Video_Podcast_Finjan_Ekonomi_Islam_TAFL.json",
+      "segments": [
+        {
+          "label": "05:05 – 05:41",
+          "startSec": 305,
+          "endSec": 341
+        },
+        {
+          "label": "05:41 – 06:19",
+          "startSec": 341,
+          "endSec": 379
+        },
+        {
+          "label": "06:19 – 06:50",
+          "startSec": 379,
+          "endSec": 410
+        },
+        {
+          "label": "06:50 – 07:32",
+          "startSec": 410,
+          "endSec": 452
+        },
+        {
+          "label": "07:32 – 08:10",
+          "startSec": 452,
+          "endSec": 490
+        },
+        {
+          "label": "08:10 – 08:45",
+          "startSec": 490,
+          "endSec": 525
+        },
+        {
+          "label": "08:45 – 09:14",
+          "startSec": 525,
+          "endSec": 554
+        }
+      ],
+      "updatedAt": "2026-12-09"
+    },
+    {
       "id": "video_forum_investasi_doha_2026",
       "category": "VIDEO_ANALYSIS",
       "dayLabel": "Video 41",
