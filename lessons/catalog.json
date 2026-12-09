@@ -1,7 +1,51 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-09",
   "lessons": [
+    {
+      "id": "video_forum_investasi_doha_2026",
+      "category": "VIDEO_ANALYSIS",
+      "dayLabel": "Video 41",
+      "dateLabel": "09 Dec 2026",
+      "title": "Forum Investasi Dunia di Doha & Tantangan Rantai Pasok Global",
+      "subtitle": "UNCTAD, Aliran FDI 2025 & Strategi Perdagangan Qatar",
+      "sourceName": "AlJazeera Arabic (قناة الجزيرة)",
+      "level": "CEFR B2–C1",
+      "youtubeVideoId": "3NRYBmIrLs4",
+      "startSeconds": 0,
+      "endSeconds": 162,
+      "pdfFileName": "Bahasa_Arab_Analisis_Video_Forum_Investasi_Doha_TAFL.pdf",
+      "jsonFileName": "Bahasa_Arab_Analisis_Video_Forum_Investasi_Doha_TAFL.json",
+      "jsonUrl": "https://raw.githubusercontent.com/jodijhouranda/shalatvibe-gt5/main/lessons/arabic_content/Bahasa_Arab_Analisis_Video_Forum_Investasi_Doha_TAFL.json",
+      "segments": [
+        {
+          "label": "00:00 – 00:40",
+          "startSec": 0,
+          "endSec": 40
+        },
+        {
+          "label": "00:40 – 01:28",
+          "startSec": 40,
+          "endSec": 88
+        },
+        {
+          "label": "01:28 – 01:55",
+          "startSec": 88,
+          "endSec": 115
+        },
+        {
+          "label": "01:55 – 02:23",
+          "startSec": 115,
+          "endSec": 143
+        },
+        {
+          "label": "02:23 – 02:42",
+          "startSec": 143,
+          "endSec": 162
+        }
+      ],
+      "updatedAt": "2026-12-09"
+    },
     {
       "id": "video_podcast_ghilaf_filsafat_budaya",
       "category": "VIDEO_ANALYSIS",
