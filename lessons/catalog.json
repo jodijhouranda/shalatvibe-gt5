@@ -3,6 +3,60 @@
   "updatedAt": "2026-12-10",
   "lessons": [
     {
+      "id": "video_podcast_bidon_waraq_demokrasi_liberalisme_2026",
+      "category": "VIDEO_ANALYSIS",
+      "dayLabel": "Video 44",
+      "dateLabel": "10 Dec 2026",
+      "title": "Podcast Bidon Waraq: Evolusi Otoritas Akal, Demokrasi & Liberalisme Barat",
+      "subtitle": "Dari Revolusi Prancis hingga Tesis Akhir Sejarah bersama Dr. Nayef bin Nahar",
+      "sourceName": "بودكاست بدون ورق",
+      "level": "CEFR B2–C1",
+      "youtubeVideoId": "QqIV0fsK2uw",
+      "startSeconds": 458,
+      "endSeconds": 715,
+      "pdfFileName": "Bahasa_Arab_Analisis_Video_Podcast_Bidon_Waraq_Demokrasi_Liberalisme_TAFL.pdf",
+      "jsonFileName": "Bahasa_Arab_Analisis_Video_Podcast_Bidon_Waraq_Demokrasi_Liberalisme_TAFL.json",
+      "jsonUrl": "https://raw.githubusercontent.com/jodijhouranda/shalatvibe-gt5/main/lessons/arabic_content/Bahasa_Arab_Analisis_Video_Podcast_Bidon_Waraq_Demokrasi_Liberalisme_TAFL.json",
+      "segments": [
+        {
+          "label": "07:38 – 08:13",
+          "startSec": 458,
+          "endSec": 493
+        },
+        {
+          "label": "08:13 – 08:48",
+          "startSec": 493,
+          "endSec": 528
+        },
+        {
+          "label": "08:48 – 09:27",
+          "startSec": 528,
+          "endSec": 567
+        },
+        {
+          "label": "09:27 – 10:06",
+          "startSec": 567,
+          "endSec": 606
+        },
+        {
+          "label": "10:06 – 10:48",
+          "startSec": 606,
+          "endSec": 648
+        },
+        {
+          "label": "10:48 – 11:25",
+          "startSec": 648,
+          "endSec": 685
+        },
+        {
+          "label": "11:25 – 11:55",
+          "startSec": 685,
+          "endSec": 715
+        }
+      ],
+      "updatedAt": "2026-12-10"
+    },
+    {
       "id": "video_konsumsi_air_ai_2026",
       "category": "VIDEO_ANALYSIS",
       "dayLabel": "Video 43",
