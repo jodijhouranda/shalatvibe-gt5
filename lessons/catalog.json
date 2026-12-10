@@ -1,7 +1,51 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-09",
+  "updatedAt": "2026-12-10",
   "lessons": [
+    {
+      "id": "video_konsumsi_air_ai_2026",
+      "category": "VIDEO_ANALYSIS",
+      "dayLabel": "Video 43",
+      "dateLabel": "10 Dec 2026",
+      "title": "Apakah Kecerdasan Buatan Akan Membuat Kita Kehausan?",
+      "subtitle": "Konsumsi Air Pusat Data AI & Dampaknya pada Sumber Air Bersih",
+      "sourceName": "AlJazeera Arabic (قناة الجزيرة)",
+      "level": "CEFR B2–C1",
+      "youtubeVideoId": "zM3mDN3tyzQ",
+      "startSeconds": 0,
+      "endSeconds": 140,
+      "pdfFileName": "Bahasa_Arab_Analisis_Video_Konsumsi_Air_AI_TAFL.pdf",
+      "jsonFileName": "Bahasa_Arab_Analisis_Video_Konsumsi_Air_AI_TAFL.json",
+      "jsonUrl": "https://raw.githubusercontent.com/jodijhouranda/shalatvibe-gt5/main/lessons/arabic_content/Bahasa_Arab_Analisis_Video_Konsumsi_Air_AI_TAFL.json",
+      "segments": [
+        {
+          "label": "00:00 – 00:34",
+          "startSec": 0,
+          "endSec": 34
+        },
+        {
+          "label": "00:34 – 01:00",
+          "startSec": 34,
+          "endSec": 60
+        },
+        {
+          "label": "01:00 – 01:30",
+          "startSec": 60,
+          "endSec": 90
+        },
+        {
+          "label": "01:30 – 01:59",
+          "startSec": 90,
+          "endSec": 119
+        },
+        {
+          "label": "01:59 – 02:20",
+          "startSec": 119,
+          "endSec": 140
+        }
+      ],
+      "updatedAt": "2026-12-10"
+    },
     {
       "id": "video_podcast_finjan_ekonomi_islam_2026",
       "category": "VIDEO_ANALYSIS",
