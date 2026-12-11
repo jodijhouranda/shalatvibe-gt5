@@ -1,7 +1,51 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-10",
+  "updatedAt": "2026-12-11",
   "lessons": [
+    {
+      "id": "video_teknologi_medis_masa_depan_2026",
+      "category": "VIDEO_ANALYSIS",
+      "dayLabel": "Video 45",
+      "dateLabel": "11 Dec 2026",
+      "title": "Teknologi Medis Revolusioner yang Akan Mengubah Wajah Dunia",
+      "subtitle": "Cetak Jantung 3D, Mikrorobot, CRISPR-Cas9 & Sel Punca Pluripoten",
+      "sourceName": "Al Jazeera Documentary (الجزيرة الوثائقية)",
+      "level": "CEFR B2–C1",
+      "youtubeVideoId": "MHn9KvgmqqE",
+      "startSeconds": 3,
+      "endSeconds": 176,
+      "pdfFileName": "Bahasa_Arab_Analisis_Video_Teknologi_Medis_Masa_Depan_TAFL.pdf",
+      "jsonFileName": "Bahasa_Arab_Analisis_Video_Teknologi_Medis_Masa_Depan_TAFL.json",
+      "jsonUrl": "https://raw.githubusercontent.com/jodijhouranda/shalatvibe-gt5/main/lessons/arabic_content/Bahasa_Arab_Analisis_Video_Teknologi_Medis_Masa_Depan_TAFL.json",
+      "segments": [
+        {
+          "label": "00:03 – 00:34",
+          "startSec": 3,
+          "endSec": 34
+        },
+        {
+          "label": "00:34 – 01:06",
+          "startSec": 34,
+          "endSec": 66
+        },
+        {
+          "label": "01:06 – 01:36",
+          "startSec": 66,
+          "endSec": 96
+        },
+        {
+          "label": "01:36 – 02:10",
+          "startSec": 96,
+          "endSec": 130
+        },
+        {
+          "label": "02:10 – 02:56",
+          "startSec": 130,
+          "endSec": 176
+        }
+      ],
+      "updatedAt": "2026-12-11"
+    },
     {
       "id": "video_podcast_bidon_waraq_demokrasi_liberalisme_2026",
       "category": "VIDEO_ANALYSIS",
