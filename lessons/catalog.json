@@ -3,6 +3,60 @@
   "updatedAt": "2026-12-11",
   "lessons": [
     {
+      "id": "video_podcast_finjan_bahasa_kolonialisme_2026",
+      "category": "VIDEO_ANALYSIS",
+      "dayLabel": "Video 46",
+      "dateLabel": "11 Dec 2026",
+      "title": "Podcast Finjan: Bahasa Sebagai Kunci Pemahaman Sejarah & Kolonialisme",
+      "subtitle": "Perbedaan Konsep Futuh, Ihtilal & Isti'mar bersama Prof. Wael Hallaq",
+      "sourceName": "إذاعة ثمانية (Podcast Finjan)",
+      "level": "CEFR B2–C1",
+      "youtubeVideoId": "bwi8SZLFe2U",
+      "startSeconds": 598,
+      "endSeconds": 860,
+      "pdfFileName": "Bahasa_Arab_Analisis_Video_Podcast_Finjan_Bahasa_Kolonialisme_TAFL.pdf",
+      "jsonFileName": "Bahasa_Arab_Analisis_Video_Podcast_Finjan_Bahasa_Kolonialisme_TAFL.json",
+      "jsonUrl": "https://raw.githubusercontent.com/jodijhouranda/shalatvibe-gt5/main/lessons/arabic_content/Bahasa_Arab_Analisis_Video_Podcast_Finjan_Bahasa_Kolonialisme_TAFL.json",
+      "segments": [
+        {
+          "label": "09:58 – 10:35",
+          "startSec": 598,
+          "endSec": 635
+        },
+        {
+          "label": "10:35 – 11:12",
+          "startSec": 635,
+          "endSec": 672
+        },
+        {
+          "label": "11:12 – 11:48",
+          "startSec": 672,
+          "endSec": 708
+        },
+        {
+          "label": "11:48 – 12:18",
+          "startSec": 708,
+          "endSec": 738
+        },
+        {
+          "label": "12:18 – 12:52",
+          "startSec": 738,
+          "endSec": 772
+        },
+        {
+          "label": "12:52 – 13:34",
+          "startSec": 772,
+          "endSec": 814
+        },
+        {
+          "label": "13:34 – 14:20",
+          "startSec": 814,
+          "endSec": 860
+        }
+      ],
+      "updatedAt": "2026-12-11"
+    },
+    {
       "id": "video_teknologi_medis_masa_depan_2026",
       "category": "VIDEO_ANALYSIS",
       "dayLabel": "Video 45",
