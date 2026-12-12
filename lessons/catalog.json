@@ -3,6 +3,67 @@
   "updatedAt": "2026-12-12",
   "lessons": [
     {
+      "id": "video_podcast_jadi_ekonomi_jerman_2026",
+      "category": "VIDEO_ANALYSIS",
+      "dayLabel": "Video 48",
+      "dateLabel": "12 Dec 2026",
+      "title": "Podcast Jadi: Rahasia Ekonomi Jerman & Pertumbuhan Tanpa Stabilitas Politik",
+      "subtitle": "Transformasi Industri, Efisiensi Kelembagaan & R&D Jerman",
+      "sourceName": "إذاعة ثمانية (بودكاست جادي)",
+      "level": "CEFR B2–C1",
+      "youtubeVideoId": "mwnCB4fKgoc",
+      "startSeconds": 90,
+      "endSeconds": 330,
+      "pdfFileName": "Bahasa_Arab_Analisis_Video_Podcast_Jadi_Ekonomi_Jerman_TAFL.pdf",
+      "jsonFileName": "Bahasa_Arab_Analisis_Video_Podcast_Jadi_Ekonomi_Jerman_TAFL.json",
+      "jsonUrl": "https://raw.githubusercontent.com/jodijhouranda/shalatvibe-gt5/main/lessons/arabic_content/Bahasa_Arab_Analisis_Video_Podcast_Jadi_Ekonomi_Jerman_TAFL.json",
+      "segments": [
+        {
+          "id": 1,
+          "startSec": 90,
+          "endSec": 122,
+          "label": "01:30 – 02:02"
+        },
+        {
+          "id": 2,
+          "startSec": 122,
+          "endSec": 159,
+          "label": "02:02 – 02:39"
+        },
+        {
+          "id": 3,
+          "startSec": 159,
+          "endSec": 195,
+          "label": "02:39 – 03:15"
+        },
+        {
+          "id": 4,
+          "startSec": 195,
+          "endSec": 234,
+          "label": "03:15 – 03:54"
+        },
+        {
+          "id": 5,
+          "startSec": 234,
+          "endSec": 273,
+          "label": "03:54 – 04:33"
+        },
+        {
+          "id": 6,
+          "startSec": 273,
+          "endSec": 313,
+          "label": "04:33 – 05:13"
+        },
+        {
+          "id": 7,
+          "startSec": 313,
+          "endSec": 330,
+          "label": "05:13 – 05:30"
+        }
+      ],
+      "updatedAt": "2026-12-12"
+    },
+    {
       "id": "video_krisis_energi_harga_minyak_dw_2026",
       "category": "VIDEO_ANALYSIS",
       "dayLabel": "Video 47",
