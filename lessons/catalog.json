@@ -1,7 +1,51 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-11",
+  "updatedAt": "2026-12-12",
   "lessons": [
+    {
+      "id": "video_krisis_energi_harga_minyak_dw_2026",
+      "category": "VIDEO_ANALYSIS",
+      "dayLabel": "Video 47",
+      "dateLabel": "12 Dec 2026",
+      "title": "Krisis Energi Global: Akankah Taruhan Penurunan Harga Minyak Berhasil?",
+      "subtitle": "Diskon Harga Minyak Kuwait & Aramco untuk Pasar Asia di Tengah Risiko Geopolitik",
+      "sourceName": "DW عربية",
+      "level": "CEFR B2–C1",
+      "youtubeVideoId": "5q_YiPGVXes",
+      "startSeconds": 9,
+      "endSeconds": 176,
+      "pdfFileName": "Bahasa_Arab_Analisis_Video_Krisis_Energi_Harga_Minyak_DW_TAFL.pdf",
+      "jsonFileName": "Bahasa_Arab_Analisis_Video_Krisis_Energi_Harga_Minyak_DW_TAFL.json",
+      "jsonUrl": "https://raw.githubusercontent.com/jodijhouranda/shalatvibe-gt5/main/lessons/arabic_content/Bahasa_Arab_Analisis_Video_Krisis_Energi_Harga_Minyak_DW_TAFL.json",
+      "segments": [
+        {
+          "label": "00:09 – 00:54",
+          "startSec": 9,
+          "endSec": 54
+        },
+        {
+          "label": "00:54 – 01:25",
+          "startSec": 54,
+          "endSec": 85
+        },
+        {
+          "label": "01:25 – 01:55",
+          "startSec": 85,
+          "endSec": 115
+        },
+        {
+          "label": "01:55 – 02:27",
+          "startSec": 115,
+          "endSec": 147
+        },
+        {
+          "label": "02:27 – 02:56",
+          "startSec": 147,
+          "endSec": 176
+        }
+      ],
+      "updatedAt": "2026-12-12"
+    },
     {
       "id": "video_podcast_finjan_bahasa_kolonialisme_2026",
       "category": "VIDEO_ANALYSIS",
